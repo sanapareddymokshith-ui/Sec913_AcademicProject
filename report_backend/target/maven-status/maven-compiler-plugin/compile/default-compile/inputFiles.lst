@@ -1,0 +1,16 @@
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\config\CorsConfig.java
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\controller\AuthController.java
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\controller\CoreReportController.java
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\controller\SemanticSearchController.java
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\dto\ReportCreateRequest.java
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\dto\ReportResponse.java
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\dto\SearchSourceResponse.java
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\dto\TemplateResponse.java
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\entity\GeneratedReport.java
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\entity\ReportContentDocument.java
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\entity\ReportTemplate.java
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\repository\GeneratedReportRepository.java
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\repository\ReportContentRepository.java
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\repository\ReportTemplateRepository.java
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\SpringbootApplication.java
+D:\DBS&DBE\Projects\Interactive_UI_report\report_backend\src\main\java\com\evaluation\springboot\util\DataSeedInitializer.java
